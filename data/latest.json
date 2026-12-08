@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02T11:31:37Z",
+  "updated": "2026-12-08T23:53:02Z",
   "sources_ok": 10,
   "sources_failed": [
     "https://trophycoach.com/clash-of-clans/guides/best-armies-by-town-hall (HTTPError)"
   ],
   "maps_source": "live",
   "digest": {
-    "date": "2026-12-02",
+    "date": "2026-12-08",
     "new_armies": 0,
-    "new_bases": 2,
+    "new_bases": 0,
     "total_armies": 33,
     "total_bases": 54,
     "highlights": []
